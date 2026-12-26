@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ornek01/Ornek01.vcxproj" Id="85cd53fa-9617-4760-a0c4-68633a366dc3" />
+  <Project Path="Ornek02/Ornek02.vcxproj" Id="e1e8d0b3-9f0d-4b99-9a12-5787ec09bb52" />
+  <Project Path="Ornek03/Ornek03.vcxproj" Id="0274c411-f553-4d47-a17c-b97cbe791b85" />
+  <Project Path="ORNEK04/ORNEK04.vcxproj" Id="7bff471a-a46d-47e4-9a64-ca1d83cb4454" />
+  <Project Path="Ornek05/Ornek05.vcxproj" Id="60d647de-64f0-40d1-9dc1-aabba0f056a5" />
+  <Project Path="Ornek06/Ornek06.vcxproj" Id="b873cc0a-c165-4e99-adb1-0680edbe10c3" />
+  <Project Path="Ornek07/Ornek07.vcxproj" Id="12ab5c5c-ac2e-448e-801d-f1aca173a27c" />
+  <Project Path="Ornek08/Ornek08.vcxproj" Id="015a8306-ddaa-45a2-acd0-95c3ea34d27f" />
+  <Project Path="Ornek09/Ornek09.vcxproj" Id="aad7f7c2-9454-482a-8fbb-b7d0249056e6" />
+  <Project Path="Ornek10/Ornek10.vcxproj" Id="04437abd-7ca6-4e17-a22a-1943f33ab2c2" />
+  <Project Path="Ornek11/Ornek11.vcxproj" Id="1282ac86-fd79-4509-bce4-e2ed15f8ce59" />
+  <Project Path="Ornek12/Ornek12.vcxproj" Id="7e927a0a-5afa-4fce-b26b-88547d4ab626" />
+  <Project Path="Ornek13/Ornek13.vcxproj" Id="bc79eb72-4c71-400a-b39e-4882d2e31ca9" />
+</Solution>

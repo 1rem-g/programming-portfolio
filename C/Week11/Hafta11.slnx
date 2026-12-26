@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ornek01/Ornek01.vcxproj" />
+  <Project Path="Ornek02/Ornek02.vcxproj" />
+  <Project Path="Ornek03/Ornek03.vcxproj" />
+  <Project Path="Ornek04/Ornek04.vcxproj" />
+  <Project Path="Ornek05/Ornek05.vcxproj" />
+  <Project Path="Ornek06/Ornek06.vcxproj" />
+  <Project Path="Ornek07/Ornek07.vcxproj" />
+  <Project Path="Ornek08/Ornek08.vcxproj" />
+  <Project Path="Ornek09/Ornek09.vcxproj" />
+  <Project Path="Ornek10/Ornek10.vcxproj" />
+  <Project Path="Ornek11/Ornek11.vcxproj" />
+  <Project Path="Ornek12/Ornek12.vcxproj" />
+  <Project Path="Ornek13/Ornek13.vcxproj" />
+  <Project Path="Ornek14/Ornek14.vcxproj" />
+</Solution>
